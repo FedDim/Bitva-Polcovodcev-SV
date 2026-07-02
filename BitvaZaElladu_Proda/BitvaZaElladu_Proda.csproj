@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9E2C9CA0-F437-4EAD-8A2E-27D7EF35C524}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BitvaZaElladu_Proda</RootNamespace>
+    <AssemblyName>BitvaZaElladu_Proda</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClassPomoch.cs" />
+    <Compile Include="FormODohode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormODohode.Designer.cs">
+      <DependentUpon>FormODohode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPodskazka.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPodskazka.Designer.cs">
+      <DependentUpon>FormPodskazka.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormΕλλάδα.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormΕλλάδα.Designer.cs">
+      <DependentUpon>FormΕλλάδα.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FormODohode.resx">
+      <DependentUpon>FormODohode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPodskazka.resx">
+      <DependentUpon>FormPodskazka.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormΕλλάδα.resx">
+      <DependentUpon>FormΕλλάδα.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ellada_Postroiki_Redactirovanue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ellada_Provincii.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ellada_SpecProvincii.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ellada_Igroki.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Αθήνα.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Σπάρτη.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Chest.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Chetire.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Dwa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Niet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Odin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Piat.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tri.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ellada_Oblasti.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ViborBezPostroiki.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ViborRejimaIgroki.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ViborRejimaOblasti.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ViborSPostroiki.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
