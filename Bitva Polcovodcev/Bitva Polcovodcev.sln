@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bitva Polcovodcev", "Bitva 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BitvaZaElladu_Proda", "..\BitvaZaElladu_Proda\BitvaZaElladu_Proda.csproj", "{9E2C9CA0-F437-4EAD-8A2E-27D7EF35C524}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BitzaZaOstrov_NoviePravila", "..\BitzaZaOstrov_NoviePravila\BitzaZaOstrov_NoviePravila.csproj", "{0E8892C2-E9C3-4C2D-B15C-6CEB58375D10}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{9E2C9CA0-F437-4EAD-8A2E-27D7EF35C524}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9E2C9CA0-F437-4EAD-8A2E-27D7EF35C524}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9E2C9CA0-F437-4EAD-8A2E-27D7EF35C524}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E8892C2-E9C3-4C2D-B15C-6CEB58375D10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E8892C2-E9C3-4C2D-B15C-6CEB58375D10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E8892C2-E9C3-4C2D-B15C-6CEB58375D10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E8892C2-E9C3-4C2D-B15C-6CEB58375D10}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
